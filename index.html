@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Declaraciones Juradas - Pisiga</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <main class="contenedor-aduana">
+        <form class="formulario-declaracion">
+            <fieldset>
+                <legend>Declaración Jurada de Mercancías - ANB Pisiga</legend>
+                <label for="txt-viajero">Nombre Completo del Pasajero / Operador:</label>
+                <input type="text" id="txt-viajero" name="viajero" required placeholder="Ej. Carlos Condori Flores">
+                <label for="txt-documento">No de Documento de Identidad / Pasaporte:</label>
+                <input type="text" id="txt-documento" name="documento" required>
+                <label for="txt-origen">Ciudad o País de Procedencia:</label>
+                <input type="text" id="txt-origen" name="origen" placeholder="Ej. Iquique - Chile">
+                <label for="txt-descripcion">Descripción Detallada de Equipaje y Valores:</label>
+                <textarea id="txt-descripcion" name="descripcion" required></textarea>
+                <div class="botones-control">
+                    <button type="submit">Validar Declaración</button>
+                </div>
+            </fieldset>
+        </form>
+    </main>
+</body>
+</html>
